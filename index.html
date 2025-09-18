@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FrutCav — Packing House</title>
+  <meta name="description" content="Maçãs selecionadas com padrão FrutCav. Classificação Sienz, logística ágil e atendimento a varejo, atacado e CEASAs.">
+  <link rel="icon" href="assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-white text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 group">
+        <img src="assets/logo-fc.svg" alt="FrutCav" class="h-9 w-9 rounded-full" />
+        <div class="leading-tight">
+          <p class="font-bold tracking-tight">FrutCav</p>
+          <p class="text-xs text-slate-500 -mt-0.5">Packing House • SC</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#servicos" class="hover:text-red-600">Serviços</a>
+        <a href="#produtos" class="hover:text-red-600">Produtos</a>
+        <a href="#sobre" class="hover:text-red-600">Sobre</a>
+        <a href="#contato" class="hover:text-red-600">Contato</a>
+      </nav>
+      <a id="waBtn"
+        href="https://wa.me/5500000000000?text=Ol%C3%A1%20FrutCav!%20Quero%20falar%20sobre%20ma%C3%A7%C3%A3s."
+        class="inline-flex items-center rounded-2xl border border-red-600 px-4 py-2 text-sm font-medium text-red-700 hover:bg-red-50"
+      >WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-red-50 via-white to-white"></div>
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+          Maçãs selecionadas, <span class="text-red-600">padrão FrutCav</span>
+        </h1>
+        <p class="mt-4 text-slate-600 md:text-lg">
+          Operamos em Santa Catarina com classificação Sienz, processos de qualidade e logística ágil para atender varejo, atacado e exportadores.
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="#contato" class="rounded-2xl bg-red-600 px-5 py-3 text-white font-semibold shadow hover:shadow-md">Solicitar cotação</a>
+          <a href="#servicos" class="rounded-2xl px-5 py-3 border font-semibold hover:bg-slate-50">Ver serviços</a>
+        </div>
+        <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+          <div class="rounded-2xl border p-4">
+            <p class="text-xl font-extrabold">+10 mil</p>
+            <p class="text-xs text-slate-500">bins/ano</p>
+          </div>
+          <div class="rounded-2xl border p-4">
+            <p class="text-xl font-extrabold">18 kg</p>
+            <p class="text-xs text-slate-500">padrão caixa</p>
+          </div>
+          <div class="rounded-2xl border p-4">
+            <p class="text-xl font-extrabold">SC</p>
+            <p class="text-xs text-slate-500">São Joaquim • Fraiburgo</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-square rounded-3xl border shadow-sm bg-white p-6">
+          <div class="h-full w-full rounded-2xl bg-gradient-to-br from-red-500/10 to-emerald-500/10 grid place-items-center">
+            <div class="text-center">
+              <img src="assets/apple-mark.svg" alt="Marca FrutCav" class="mx-auto h-28 w-28 rounded-full" />
+              <p class="mt-4 text-sm text-slate-500">Espaço para sua foto/logo</p>
+            </div>
+          </div>
+        </div>
+        <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl border shadow p-3">
+          <p class="text-xs text-slate-500">Certificação e rastreabilidade</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="mx-auto max-w-6xl px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Serviços</h2>
+    <p class="mt-2 text-slate-600">Do campo ao cliente com eficiência e padronização.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6 hover:shadow-sm transition">
+        <h3 class="font-semibold text-lg">Classificação &amp; Embalagem</h3>
+        <p class="mt-2 text-sm text-slate-600">Linha Sienz, calibres consistentes, montagem de caixa 18 kg e private label.</p>
+      </div>
+      <div class="rounded-2xl border p-6 hover:shadow-sm transition">
+        <h3 class="font-semibold text-lg">Armazenagem &amp; Tratamentos</h3>
+        <p class="mt-2 text-sm text-slate-600">Câmara fria, MCP e Atmosfera Controlada (parceiros) para maior vida de prateleira.</p>
+      </div>
+      <div class="rounded-2xl border p-6 hover:shadow-sm transition">
+        <h3 class="font-semibold text-lg">Logística &amp; Expedição</h3>
+        <p class="mt-2 text-sm text-slate-600">Paletização, romaneio, carregamento rápido e documentação para CEASAs e clientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="mx-auto max-w-6xl px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Produtos</h2>
+    <p class="mt-2 text-slate-600">Maçãs, pêssegos e ameixas selecionados.</p>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border p-6">
+        <div class="aspect-video rounded-xl bg-slate-100 grid place-items-center text-3xl">📦</div>
+        <h3 class="mt-4 font-semibold">Maçã Gala/Fuji</h3>
+        <p class="text-sm text-slate-600">Cat. 1 • calibres 100–140</p>
+      </div>
+      <div class="rounded-2xl border p-6">
+        <div class="aspect-video rounded-xl bg-slate-100 grid place-items-center text-3xl">📦</div>
+        <h3 class="mt-4 font-semibold">Pêssego</h3>
+        <p class="text-sm text-slate-600">Safra verão • seleção premium</p>
+      </div>
+      <div class="rounded-2xl border p-6">
+        <div class="aspect-video rounded-xl bg-slate-100 grid place-items-center text-3xl">📦</div>
+        <h3 class="mt-4 font-semibold">Ameixa</h3>
+        <p class="text-sm text-slate-600">Padronização e aparência</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="mx-auto max-w-6xl px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Sobre a FrutCav</h2>
+        <p class="mt-3 text-slate-600">
+          Marca catarinense com foco em qualidade, padronização e relacionamento de confiança
+          com produtores e compradores. Operamos com indicadores de custo por caixa, metas de margem e
+          transparência nas negociações.
+        </p>
+        <ul class="mt-4 text-slate-700 text-sm space-y-2 list-disc list-inside">
+          <li>Processos auditáveis e rastreáveis</li>
+          <li>Parcerias com produtores de São Joaquim e Fraiburgo</li>
+          <li>Atendimento a CEASAs e redes regionais</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl border p-6">
+        <div class="grid grid-cols-2 gap-4 text-sm">
+          <div class="rounded-xl border p-4">
+            <p class="text-xs text-slate-500">Classificadora</p>
+            <p class="font-semibold">Sienz</p>
+          </div>
+          <div class="rounded-xl border p-4">
+            <p class="text-xs text-slate-500">Caixa padrão</p>
+            <p class="font-semibold">18 kg</p>
+          </div>
+          <div class="rounded-xl border p-4">
+            <p class="text-xs text-slate-500">Volume atual</p>
+            <p class="font-semibold">+10.000 bins/ano</p>
+          </div>
+          <div class="rounded-xl border p-4">
+            <p class="text-xs text-slate-500">Indústria</p>
+            <p class="font-semibold">6–15% (média)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="mx-auto max-w-6xl px-4 py-16">
+    <div class="rounded-3xl border p-8 md:p-12 bg-gradient-to-br from-red-600 to-red-500 text-white">
+      <h3 class="text-2xl md:text-3xl font-extrabold tracking-tight">Vamos fazer negócio?</h3>
+      <p class="mt-2 text-white/90 max-w-2xl">
+        Envie uma mensagem agora e receba lista de calibres, disponibilidade e valores atualizados.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1%20FrutCav!%20Quero%20cota%C3%A7%C3%A3o%20de%20ma%C3%A7%C3%A3s."
+           class="rounded-2xl bg-white text-red-600 px-5 py-3 font-semibold hover:bg-white/90">Falar no WhatsApp</a>
+        <a href="#contato" class="rounded-2xl border border-white/30 px-5 py-3 font-semibold hover:bg-white/10">Formulário</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="mx-auto max-w-6xl px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Contato</h2>
+    <p class="mt-2 text-slate-600">Preencha e retornamos rapidamente.</p>
+    <form class="mt-8 grid md:grid-cols-2 gap-4" onsubmit="event.preventDefault(); alert('Mensagem enviada!');">
+      <input class="rounded-xl border p-3" placeholder="Nome" required />
+      <input class="rounded-xl border p-3" placeholder="Telefone/WhatsApp" required />
+      <input class="rounded-xl border p-3 md:col-span-2" placeholder="E-mail (opcional)" />
+      <textarea class="rounded-xl border p-3 md:col-span-2" placeholder="Mensagem" required></textarea>
+      <button type="submit" class="rounded-2xl bg-red-600 text-white px-5 py-3 font-semibold w-fit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-slate-600 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> FrutCav • Santa Catarina, Brasil</p>
+      <div class="flex gap-4">
+        <a href="#top" class="hover:text-red-600">Voltar ao topo</a>
+        <a href="#" class="hover:text-red-600">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
